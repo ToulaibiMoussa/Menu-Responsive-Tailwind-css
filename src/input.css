@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+@layer base {
+    /* Modification après */
+};
+
+.clamp {
+    font-size: clamp(1.7rem, 2vw, 5rem);
+}

@@ -8,10 +8,10 @@
         <link rel="stylesheet" href="output.css">
     </head>
 
-    <body>
-        <header class="py-3 px-3 shadow-lg  md:h-auto">
+    <body class="h-screen">
+        <header class="py-3 px-3 shadow-lg  md:h-auto h-[10dvh]">
             <nav class="flex justify-between md:justify-around items-center px-4 md:px-auto">
-                <a href="#" class="font-bold text-lg text-gray-800 hover:text-blue-600 ">
+                <a href="#" class="font-bold text-2xl text-blue-600 ">
                     Tailwind CSS
                 </a>
                 
@@ -30,6 +30,21 @@
                 </button>
             </nav>
         </header>
+
+        <main class="h-[80dvh] flex justify-center items-center text-center">
+            <div class="container mx-auto px-4 py-8">
+                <h1 class="clamp font-bold mb-4">
+                    Welcome to My first <span class="text-blue-500"> Design with Tailwind CSS</span>
+                </h1>
+                <p class="text-lg text-gray-700">This is a simple example of using Tailwind CSS in a project.</p>
+            </div>
+        </main>
+
+        <footer class="h-[10dvh]">
+            <p class="text-center text-gray-500 text-lg">
+                &copy;2026 Tailwind CSS. All rights reserved.
+            </p>
+        </footer>
 
         <script src="../script.js"></script>
     </body>
